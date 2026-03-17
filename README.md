@@ -87,7 +87,7 @@ Je suis un **Développeur Web & Mobile Full Stack** passionné par la création 
 ### 📫 Me contacter
 
 <p align="left">
-<a href="https://linkedin.com/in/chretien-kalala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Chretien Kalala" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/chretienkalala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Chretien Kalala" height="30" width="40" /></a>
 <a href="mailto:chretienkalala22@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
 </p>
 
