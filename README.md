@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20Gestures/Waving%20Hand.png" width="35" /> Hey, moi c’est Chretien Kalala
+# 👋 Hey, moi c’est Chretien Kalala
 <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Fullstack+Developer;UI/UX+Craftsman;Creative+Technologist;Building+Impactful+Digital+Experiences" /> </p>
 ⚡ À propos de moi
 <p align="center"> <img src="https://img.shields.io/badge/Focus-Fullstack%20Development-00F7FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Kinshasa-0A66C2?style=for-the-badge" /> <img src="https://img.shields.io/badge/Available-Freelance-success?style=for-the-badge" /> </p> <table> <tr> <td width="60%">
@@ -26,7 +26,7 @@ Je construis des applications rapides, modernes et scalables avec une forte atte
 🚀 Projets Clés
 
 🟣 Fondation MBEMBA
-→ Plateforme NGO optimisée SEO & UX
+→ Plateforme ASBL optimisée SEO & UX
 
 🔵 Kadea Online
 → Backend scalable (Strapi)
