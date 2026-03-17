@@ -70,8 +70,8 @@ Je suis un **Développeur Web & Mobile Full Stack** passionné par la création 
 ### 📊 Mes Statistiques GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VOTRE_PSEUDO_GITHUB&show_icons=true&theme=tokyonight" alt="Stats de Chretien" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VOTRE_PSEUDO_GITHUB&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kalala22&show_icons=true&theme=tokyonight" alt="Stats de Chretien" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalala22&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
 </p>
 
 ---
@@ -79,7 +79,7 @@ Je suis un **Développeur Web & Mobile Full Stack** passionné par la création 
 ### 🌟 Projets Sélectionnés
 
 * **Fondation MBEMBA** : Développement d'une plateforme web pour une ONG (Next.js, SEO, UI/UX).
-* **KM-Event** : Backend robuste développé avec Symfony et Doctrine pour la gestion d'événements.
+* **Kadea Online** : Backend robuste développé avec Strapi, une plateforme E-Learning.
 * **Portfolio Photographie** : Un projet mêlant technique et visuel pour exposer mon travail studio et corporate.
 
 ---
@@ -88,7 +88,7 @@ Je suis un **Développeur Web & Mobile Full Stack** passionné par la création 
 
 <p align="left">
 <a href="https://linkedin.com/in/chretien-kalala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Chretien Kalala" height="30" width="40" /></a>
-<a href="mailto:votre-email@exemple.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
+<a href="mailto:chretienkalala22@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
 </p>
 
 <p align="right"><i>Dernière mise à jour : Mars 2026 🌍</i></p>
