@@ -1,94 +1,39 @@
-# Salut ! Moi c'est Chretien Kalala 👋
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20Gestures/Waving%20Hand.png" width="35" /> Hey, moi c’est Chretien Kalala
+<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Fullstack+Developer;UI/UX+Craftsman;Creative+Technologist;Building+Impactful+Digital+Experiences" /> </p>
+⚡ À propos de moi
+<p align="center"> <img src="https://img.shields.io/badge/Focus-Fullstack%20Development-00F7FF?style=for-the-badge" /> <img src="https://img.shields.io/badge/Location-Kinshasa-0A66C2?style=for-the-badge" /> <img src="https://img.shields.io/badge/Available-Freelance-success?style=for-the-badge" /> </p> <table> <tr> <td width="60%">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer;Mobile+App+Developer;Professional+Photographer" alt="Typing SVG" />
-</p>
+Je construis des applications rapides, modernes et scalables avec une forte attention au détail.
 
----
+💡 Je combine code + design + storytelling pour créer des expériences uniques
+🎯 Objectif : transformer des idées en produits concrets
 
-### 👨‍💻 À propos de moi
+🔹 Fullstack : JavaScript / TypeScript
+🔹 Frontend : React, Vue, Next.js
+🔹 Mobile : Flutter
+🔹 Backend : Node.js, AdonisJS, Symfony
+🔹 Design : Figma + approche minimaliste
 
-Je suis un **Développeur Web & Mobile Full Stack** passionné par la création d'interfaces épurées et d'architectures robustes. Basé à Kinshasa, j'allie rigueur technique et sens esthétique pour transformer des idées complexes en produits numériques intuitifs.
+📸 Bonus : Photographe → sens visuel avancé
 
-- 🚀 Actuellement focalisé sur l'écosystème **JavaScript/TypeScript** et le développement mobile.
-- 🎨 Adepte du design **minimaliste** (inspiré par Notion et Linear).
-- 📸 Également **Photographe Professionnel**, ce qui nourrit mon souci du détail et de l'image de marque.
+</td> <td align="center"> <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" /> </td> </tr> </table>
+🧠 Stack & Tools
+<p align="center"> <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,adonis,flutter,symfony,tailwind,postgres,docker,figma&perline=6" /> </p>
 
----
+⚙️ Currently Building
+<p align="center"> <img src="https://img.shields.io/badge/🚀-AI%20Hairstyle%20App-black?style=for-the-badge" /> <img src="https://img.shields.io/badge/📚-E--Learning%20Platform-blue?style=for-the-badge" /> <img src="https://img.shields.io/badge/📸-Creative%20Studio-orange?style=for-the-badge" /> </p>
 
-### 🛠 Stack Technique
+🚀 Projets Clés
 
-<table align="center">
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" />
-      <br />React / Next.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vue" width="40" height="40" alt="Vue" />
-      <br />Vue.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node" />
-      <br />Node.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=adonis" width="40" height="40" alt="Adonis" />
-      <br />AdonisJS
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=flutter" width="40" height="40" alt="Flutter" />
-      <br />Flutter
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=symfony" width="40" height="40" alt="Symfony" />
-      <br />Symfony
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind" />
-      <br />Tailwind
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=postgresql" width="40" height="40" alt="Postgres" />
-      <br />PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=figma" width="40" height="40" alt="Figma" />
-      <br />Figma
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" />
-      <br />Docker
-    </td>
-  </tr>
-</table>
+🟣 Fondation MBEMBA
+→ Plateforme NGO optimisée SEO & UX
 
----
+🔵 Kadea Online
+→ Backend scalable (Strapi)
 
-### 📊 Mes Statistiques GitHub
+🟠 Portfolio Photo
+→ Expérience immersive & branding
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kalala22&show_icons=true&theme=tokyonight" alt="Stats de Chretien" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalala22&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
-</p>
-
----
-
-### 🌟 Projets Sélectionnés
-
-* **Fondation MBEMBA** : Développement d'une plateforme web pour une ONG (Next.js, SEO, UI/UX).
-* **Kadea Online** : Backend robuste développé avec Strapi, une plateforme E-Learning.
-* **Portfolio Photographie** : Un projet mêlant technique et visuel pour exposer mon travail studio et corporate.
-
----
-
-### 📫 Me contacter
-
-<p align="left">
-<a href="https://linkedin.com/in/chretienkalala" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Chretien Kalala" height="30" width="40" /></a>
-<a href="mailto:chretienkalala22@gmail.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
-</p>
-
-<p align="right"><i>Dernière mise à jour : Mars 2026 🌍</i></p>
+🤝 Connect with me
+<p align="center"> <a href="https://linkedin.com/in/chretienkalala"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /> </a> <a href="mailto:chretienkalala22@gmail.com"> <img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> <a href="https://portfolio-chretien.netlify.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-000?style=for-the-badge&logo=vercel" /> </a> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:007BFF&height=120&section=footer" /> </p>
